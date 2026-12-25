@@ -1,0 +1,77 @@
+images {
+  image: "/art/background.png"
+}
+images {
+  image: "/art/title.png"
+}
+images {
+  image: "/art/workshop.png"
+}
+images {
+  image: "/art/pool.png"
+}
+images {
+  image: "/art/house1.png"
+}
+images {
+  image: "/art/house2.png"
+}
+images {
+  image: "/art/house3.png"
+}
+images {
+  image: "/art/house4.png"
+}
+images {
+  image: "/art/player.png"
+}
+images {
+  image: "/art/item1.png"
+}
+images {
+  image: "/art/item2.png"
+}
+images {
+  image: "/art/item3.png"
+}
+images {
+  image: "/art/item4.png"
+}
+images {
+  image: "/art/item5.png"
+}
+images {
+  image: "/art/item6.png"
+}
+images {
+  image: "/art/item7.png"
+}
+images {
+  image: "/art/item8.png"
+}
+images {
+  image: "/art/item9.png"
+}
+images {
+  image: "/art/panel.png"
+}
+images {
+  image: "/art/star.png"
+}
+images {
+  image: "/art/lock.png"
+}
+images {
+  image: "/art/check.png"
+}
+images {
+  image: "/art/particle.png"
+}
+images {
+  image: "/art/clock.png"
+}
+images {
+  image: "/art/cloud.png"
+}
+margin: 2
+extrude_borders: 2

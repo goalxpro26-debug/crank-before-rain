@@ -1,0 +1,160 @@
+{
+  "passed": 12,
+  "total": 12,
+  "rows": [
+    {
+      "level": 1,
+      "name": "Clouds Over the Market",
+      "ok": true,
+      "score": 390,
+      "botScore": 390,
+      "minutes": 9,
+      "botMinutes": 9,
+      "stars": 3,
+      "missionok": "1",
+      "screen": "win"
+    },
+    {
+      "level": 2,
+      "name": "The Borrowed Wrench",
+      "ok": true,
+      "score": 390,
+      "botScore": 390,
+      "minutes": 7,
+      "botMinutes": 7,
+      "stars": 3,
+      "missionok": "1",
+      "screen": "win"
+    },
+    {
+      "level": 3,
+      "name": "Bakery Detour",
+      "ok": true,
+      "score": 390,
+      "botScore": 390,
+      "minutes": 14,
+      "botMinutes": 14,
+      "stars": 3,
+      "missionok": "1",
+      "screen": "win"
+    },
+    {
+      "level": 4,
+      "name": "Dry Shoes",
+      "ok": true,
+      "score": 390,
+      "botScore": 390,
+      "minutes": 13,
+      "botMinutes": 13,
+      "stars": 3,
+      "missionok": "1",
+      "screen": "win"
+    },
+    {
+      "level": 5,
+      "name": "Lamp at the Fountain",
+      "ok": true,
+      "score": 380,
+      "botScore": 380,
+      "minutes": 14,
+      "botMinutes": 14,
+      "stars": 3,
+      "missionok": "1",
+      "screen": "win"
+    },
+    {
+      "level": 6,
+      "name": "Under the Arch",
+      "ok": true,
+      "score": 380,
+      "botScore": 380,
+      "minutes": 11,
+      "botMinutes": 11,
+      "stars": 3,
+      "missionok": "1",
+      "screen": "win"
+    },
+    {
+      "level": 7,
+      "name": "Bus Stop Sprint",
+      "ok": true,
+      "score": 380,
+      "botScore": 380,
+      "minutes": 12,
+      "botMinutes": 12,
+      "stars": 3,
+      "missionok": "1",
+      "screen": "win"
+    },
+    {
+      "level": 8,
+      "name": "Few Hands",
+      "ok": true,
+      "score": 380,
+      "botScore": 380,
+      "minutes": 16,
+      "botMinutes": 16,
+      "stars": 3,
+      "missionok": "1",
+      "screen": "win"
+    },
+    {
+      "level": 9,
+      "name": "Orchard Gate Visit",
+      "ok": true,
+      "score": 380,
+      "botScore": 380,
+      "minutes": 14,
+      "botMinutes": 14,
+      "stars": 3,
+      "missionok": "1",
+      "screen": "win"
+    },
+    {
+      "level": 10,
+      "name": "Low Street Rising",
+      "ok": true,
+      "score": 380,
+      "botScore": 380,
+      "minutes": 14,
+      "botMinutes": 14,
+      "stars": 3,
+      "missionok": "1",
+      "screen": "win"
+    },
+    {
+      "level": 11,
+      "name": "Lamp Before Dark",
+      "ok": true,
+      "score": 380,
+      "botScore": 380,
+      "minutes": 18,
+      "botMinutes": 18,
+      "stars": 3,
+      "missionok": "1",
+      "screen": "win"
+    },
+    {
+      "level": 12,
+      "name": "Pool House Storm",
+      "ok": true,
+      "score": 380,
+      "botScore": 380,
+      "minutes": 21,
+      "botMinutes": 21,
+      "stars": 3,
+      "missionok": "1",
+      "screen": "win"
+    }
+  ],
+  "errors": [],
+  "logs": [
+    "IGNORED-REQFAIL(ad): https://integration.gamepix.com/sdk/v3/gamepix.sdk.js",
+    "error: Failed to load resource: net::ERR_PROXY_CONNECTION_FAILED",
+    "error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "log: Running...",
+    "log: %c    %c    Made with Defold    %c    %c    https://www.defold.com background: #fd6623; padding:5px 0; border: 5px; background: #272c31; color: #fafafa; padding:5px 0; background: #39a3e4; padding:5px 0; background: #ffffff; color: #000000; padding:5px 0;",
+    "log: ",
+    "error: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+}

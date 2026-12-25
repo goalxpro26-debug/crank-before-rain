@@ -1,0 +1,329 @@
+{
+  "passed": 56,
+  "total": 56,
+  "results": [
+    {
+      "name": "page loads, title state reported",
+      "ok": true,
+      "detail": "CBR|screen=title|level=0|n=0|pos=0|held=0|mask=0|steps=0|budget=0|trades=0|waits=0|start_held=0|mission=|param=0|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg="
+    },
+    {
+      "name": "canvas non-blank (title distinct colors)",
+      "ok": true,
+      "detail": "distinct=196"
+    },
+    {
+      "name": "level defs parsed (12 levels, L1/L12 bot score+minutes)",
+      "ok": true,
+      "detail": "defs=12 L1 bot=390/9 L12 bot=380/21"
+    },
+    {
+      "name": "GD SDK present (window.gdsdk object)",
+      "ok": true,
+      "detail": "{\"gdsdk\":\"object\",\"gameId\":\"PLACEHOLDER\",\"gdDefoldOnEvent\":\"function\"}"
+    },
+    {
+      "name": "GD_OPTIONS gameId is PLACEHOLDER",
+      "ok": true,
+      "detail": "gameId=PLACEHOLDER"
+    },
+    {
+      "name": "GD_DEFOLD.onEvent present",
+      "ok": true,
+      "detail": "{\"gdsdk\":\"object\",\"gameId\":\"PLACEHOLDER\",\"gdDefoldOnEvent\":\"function\"}"
+    },
+    {
+      "name": "SDK_READY in console logs",
+      "ok": true,
+      "detail": "logs=log: noMinijuegosSDK false | log: %c %c %c GameDistribution.com HTML5 SDK | Version: 1.43.63 %c %c %c background: #9854d8 background: #6c2ca7 color: #fff; background: #450f78; background: #6c2ca7 background: #9854d8 background: #ffffff | log: %c [developer-event] background: white; color:green; border-radius:3px;padding:6px;font-weight:bold {name: SDK_READY, data: Object, source: core}"
+    },
+    {
+      "name": "HOW TO opens overlay",
+      "ok": true,
+      "detail": "CBR|screen=howto|level=0|n=0|pos=0|held=0|mask=0|steps=0|budget=0|trades=0|waits=0|start_held=0|mission=|param=0|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg="
+    },
+    {
+      "name": "HOW TO close returns to title",
+      "ok": true,
+      "detail": "CBR|screen=title|level=0|n=0|pos=0|held=0|mask=0|steps=0|budget=0|trades=0|waits=0|start_held=0|mission=|param=0|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg="
+    },
+    {
+      "name": "LEVELS opens level select (fresh profile, unlocked=1)",
+      "ok": true,
+      "detail": "CBR|screen=levels|level=0|n=0|pos=0|held=0|mask=0|steps=0|budget=0|trades=0|waits=0|start_held=0|mission=|param=0|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg="
+    },
+    {
+      "name": "locked level 12 click refused, still on levels screen",
+      "ok": true,
+      "detail": "CBR|screen=levels|level=0|n=0|pos=0|held=0|mask=0|steps=0|budget=0|trades=0|waits=0|start_held=0|mission=|param=0|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg=refuse-locked"
+    },
+    {
+      "name": "BACK returns to title",
+      "ok": true,
+      "detail": "CBR|screen=title|level=0|n=0|pos=0|held=0|mask=0|steps=0|budget=0|trades=0|waits=0|start_held=0|mission=|param=0|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg=refuse-locked"
+    },
+    {
+      "name": "PLAY starts level 1 (workshop, start tool, 0 minutes)",
+      "ok": true,
+      "detail": "CBR|screen=play|level=1|n=7|pos=1|held=4|mask=0|steps=0|budget=13|trades=0|waits=0|start_held=4|mission=swift|param=10|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg=start"
+    },
+    {
+      "name": "UNDO with empty history refused (refuse-undo, 0 min)",
+      "ok": true,
+      "detail": "CBR|screen=play|level=1|n=7|pos=1|held=4|mask=0|steps=0|budget=13|trades=0|waits=0|start_held=4|mission=swift|param=10|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg=refuse-undo"
+    },
+    {
+      "name": "TRADE with no trader refused (refuse-notrader)",
+      "ok": true,
+      "detail": "CBR|screen=play|level=1|n=7|pos=1|held=4|mask=0|steps=0|budget=13|trades=0|waits=0|start_held=4|mission=swift|param=10|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg=refuse-notrader"
+    },
+    {
+      "name": "far house 5 refused (refuse-far, 0 min)",
+      "ok": true,
+      "detail": "CBR|screen=play|level=1|n=7|pos=1|held=4|mask=0|steps=0|budget=13|trades=0|waits=0|start_held=4|mission=swift|param=10|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg=refuse-far"
+    },
+    {
+      "name": "manual bot action 1 (walk to 3) matches JS mirror",
+      "ok": true,
+      "detail": "CBR|screen=play|level=1|n=7|pos=3|held=4|mask=0|steps=1|budget=13|trades=0|waits=0|start_held=4|mission=swift|param=10|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg=moved"
+    },
+    {
+      "name": "manual bot action 2 (trade) matches JS mirror",
+      "ok": true,
+      "detail": "CBR|screen=play|level=1|n=7|pos=3|held=9|mask=1|steps=2|budget=13|trades=1|waits=0|start_held=4|mission=swift|param=10|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg=traded"
+    },
+    {
+      "name": "UNDO x2 returns to start (pos/held/mask restored)",
+      "ok": true,
+      "detail": "CBR|screen=play|level=1|n=7|pos=1|held=4|mask=0|steps=0|budget=13|trades=0|waits=0|start_held=4|mission=swift|param=10|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg=undo"
+    },
+    {
+      "name": "walk registers again before RESET",
+      "ok": true,
+      "detail": "CBR|screen=play|level=1|n=7|pos=3|held=4|mask=0|steps=1|budget=13|trades=0|waits=0|start_held=4|mission=swift|param=10|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg=moved"
+    },
+    {
+      "name": "RESET restores start (pos 1, start tool, 0 min)",
+      "ok": true,
+      "detail": "CBR|screen=play|level=1|n=7|pos=1|held=4|mask=0|steps=0|budget=13|trades=0|waits=0|start_held=4|mission=swift|param=10|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg=reset"
+    },
+    {
+      "name": "P pauses in play",
+      "ok": true,
+      "detail": "CBR|screen=play|level=1|n=7|pos=1|held=4|mask=0|steps=0|budget=13|trades=0|waits=0|start_held=4|mission=swift|param=10|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=1|muted=0|auto=0|dbg=reset"
+    },
+    {
+      "name": "walk click while paused refused (refuse-paused, 0 min)",
+      "ok": true,
+      "detail": "CBR|screen=play|level=1|n=7|pos=1|held=4|mask=0|steps=0|budget=13|trades=0|waits=0|start_held=4|mission=swift|param=10|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=1|muted=0|auto=0|dbg=refuse-paused"
+    },
+    {
+      "name": "RESUME button unpauses",
+      "ok": true,
+      "detail": "CBR|screen=play|level=1|n=7|pos=1|held=4|mask=0|steps=0|budget=13|trades=0|waits=0|start_held=4|mission=swift|param=10|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg=refuse-paused"
+    },
+    {
+      "name": "M key toggles mute",
+      "ok": true,
+      "detail": "muted 0 -> 1"
+    },
+    {
+      "name": "M key toggles mute back",
+      "ok": true,
+      "detail": "CBR|screen=play|level=1|n=7|pos=1|held=4|mask=0|steps=0|budget=13|trades=0|waits=0|start_held=4|mission=swift|param=10|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg=refuse-paused"
+    },
+    {
+      "name": "HUD pause button pauses",
+      "ok": true,
+      "detail": "CBR|screen=play|level=1|n=7|pos=1|held=4|mask=0|steps=0|budget=13|trades=0|waits=0|start_held=4|mission=swift|param=10|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=1|muted=0|auto=0|dbg=refuse-paused"
+    },
+    {
+      "name": "RESUME after HUD pause unpauses",
+      "ok": true,
+      "detail": "CBR|screen=play|level=1|n=7|pos=1|held=4|mask=0|steps=0|budget=13|trades=0|waits=0|start_held=4|mission=swift|param=10|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg=refuse-paused"
+    },
+    {
+      "name": "A toggles autoplay bot on",
+      "ok": true,
+      "detail": "CBR|screen=play|level=1|n=7|pos=3|held=4|mask=0|steps=1|budget=13|trades=0|waits=0|start_held=4|mission=swift|param=10|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|auto=1|dbg=moved"
+    },
+    {
+      "name": "autoplay wins L1 exact bot score/minutes, stars=3, mission=1",
+      "ok": true,
+      "detail": "CBR|screen=win|level=1|n=7|pos=7|held=7|mask=3|steps=9|budget=13|trades=2|waits=0|start_held=4|mission=swift|param=10|missionok=1|score=390|stars=3|unlocked=2|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg=win"
+    },
+    {
+      "name": "NEXT LEVEL starts level 2",
+      "ok": true,
+      "detail": "CBR|screen=play|level=2|n=7|pos=1|held=3|mask=0|steps=0|budget=11|trades=0|waits=0|start_held=3|mission=fewhands|param=2|missionok=0|score=0|stars=0|unlocked=2|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg=start"
+    },
+    {
+      "name": "HUD MENU returns to title",
+      "ok": true,
+      "detail": "CBR|screen=title|level=2|n=7|pos=1|held=3|mask=0|steps=0|budget=11|trades=0|waits=0|start_held=3|mission=fewhands|param=2|missionok=0|score=0|stars=0|unlocked=2|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg=start"
+    },
+    {
+      "name": "LEVELS shows unlocked>=2 after L1 win",
+      "ok": true,
+      "detail": "CBR|screen=levels|level=2|n=7|pos=1|held=3|mask=0|steps=0|budget=11|trades=0|waits=0|start_held=3|mission=fewhands|param=2|missionok=0|score=0|stars=0|unlocked=2|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg=start"
+    },
+    {
+      "name": "BACK from levels to title",
+      "ok": true,
+      "detail": "CBR|screen=title|level=2|n=7|pos=1|held=3|mask=0|steps=0|budget=11|trades=0|waits=0|start_held=3|mission=fewhands|param=2|missionok=0|score=0|stars=0|unlocked=2|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg=start"
+    },
+    {
+      "name": "U on title unlocks all (unlocked=12)",
+      "ok": true,
+      "detail": "CBR|screen=title|level=2|n=7|pos=1|held=3|mask=0|steps=0|budget=11|trades=0|waits=0|start_held=3|mission=fewhands|param=2|missionok=0|score=0|stars=0|unlocked=12|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg=unlock"
+    },
+    {
+      "name": "level 12 entered from grid (start tool, budget from lua)",
+      "ok": true,
+      "detail": "CBR|screen=play|level=12|n=9|pos=1|held=5|mask=0|steps=0|budget=24|trades=0|waits=0|start_held=5|mission=underpass|param=0|missionok=0|score=0|stars=0|unlocked=12|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg=start"
+    },
+    {
+      "name": "autoplay wins L12 exact bot score/minutes, stars=3, mission=1",
+      "ok": true,
+      "detail": "CBR|screen=win|level=12|n=9|pos=9|held=7|mask=31|steps=21|budget=24|trades=5|waits=0|start_held=5|mission=underpass|param=0|missionok=1|score=380|stars=3|unlocked=12|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg=win"
+    },
+    {
+      "name": "MENU via win panel returns to title",
+      "ok": true,
+      "detail": "CBR|screen=title|level=12|n=9|pos=9|held=7|mask=31|steps=21|budget=24|trades=5|waits=0|start_held=5|mission=underpass|param=0|missionok=1|score=380|stars=3|unlocked=12|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg=win"
+    },
+    {
+      "name": "waiting out the storm reaches lose screen",
+      "ok": true,
+      "detail": "CBR|screen=lose|level=1|n=7|pos=1|held=4|mask=0|steps=3|budget=13|trades=0|waits=3|start_held=4|mission=swift|param=10|missionok=1|score=0|stars=0|unlocked=12|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg=lose-stuck"
+    },
+    {
+      "name": "TRY AGAIN returns to play at start, 0 minutes",
+      "ok": true,
+      "detail": "CBR|screen=play|level=1|n=7|pos=1|held=4|mask=0|steps=0|budget=13|trades=0|waits=0|start_held=4|mission=swift|param=10|missionok=0|score=0|stars=0|unlocked=12|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg=start"
+    },
+    {
+      "name": "HUD MENU from retry back to title",
+      "ok": true,
+      "detail": "CBR|screen=title|level=1|n=7|pos=1|held=4|mask=0|steps=0|budget=13|trades=0|waits=0|start_held=4|mission=swift|param=10|missionok=0|score=0|stars=0|unlocked=12|endless=0|wave=0|fails=0|paused=0|muted=0|auto=0|dbg=start"
+    },
+    {
+      "name": "ENDLESS starts wave 1 (fails=0, tool/budget = proof)",
+      "ok": true,
+      "detail": "CBR|screen=play|level=0|n=8|pos=1|held=3|mask=0|steps=0|budget=14|trades=0|waits=0|start_held=3|mission=swift|param=10|missionok=0|score=0|stars=0|unlocked=12|endless=1|wave=1|fails=0|paused=0|muted=0|auto=0|dbg=start"
+    },
+    {
+      "name": "P pauses in endless",
+      "ok": true,
+      "detail": "CBR|screen=play|level=0|n=8|pos=1|held=3|mask=0|steps=0|budget=14|trades=0|waits=0|start_held=3|mission=swift|param=10|missionok=0|score=0|stars=0|unlocked=12|endless=1|wave=1|fails=0|paused=1|muted=0|auto=0|dbg=start"
+    },
+    {
+      "name": "RESUME unpauses in endless",
+      "ok": true,
+      "detail": "CBR|screen=play|level=0|n=8|pos=1|held=3|mask=0|steps=0|budget=14|trades=0|waits=0|start_held=3|mission=swift|param=10|missionok=0|score=0|stars=0|unlocked=12|endless=1|wave=1|fails=0|paused=0|muted=0|auto=0|dbg=start"
+    },
+    {
+      "name": "M toggles mute in endless",
+      "ok": true,
+      "detail": "muted 0 -> 1"
+    },
+    {
+      "name": "M toggles mute back in endless",
+      "ok": true,
+      "detail": "CBR|screen=play|level=0|n=8|pos=1|held=3|mask=0|steps=0|budget=14|trades=0|waits=0|start_held=3|mission=swift|param=10|missionok=0|score=0|stars=0|unlocked=12|endless=1|wave=1|fails=0|paused=0|muted=0|auto=0|dbg=start"
+    },
+    {
+      "name": "autoplay wins endless wave 1 exact proof score/minutes",
+      "ok": true,
+      "detail": "CBR|screen=win|level=0|n=8|pos=8|held=7|mask=7|steps=9|budget=14|trades=3|waits=0|start_held=3|mission=swift|param=10|missionok=1|score=400|stars=3|unlocked=12|endless=1|wave=1|fails=0|paused=0|muted=0|auto=0|dbg=win proof=400/9"
+    },
+    {
+      "name": "NEXT starts endless wave 2",
+      "ok": true,
+      "detail": "CBR|screen=play|level=0|n=8|pos=1|held=9|mask=0|steps=0|budget=18|trades=0|waits=0|start_held=9|mission=fewhands|param=3|missionok=0|score=0|stars=0|unlocked=12|endless=1|wave=2|fails=0|paused=0|muted=0|auto=0|dbg=start"
+    },
+    {
+      "name": "endless waiting wave 1 reaches lose (fails=1)",
+      "ok": true,
+      "detail": "CBR|screen=lose|level=0|n=8|pos=1|held=9|mask=0|steps=5|budget=18|trades=0|waits=5|start_held=9|mission=fewhands|param=3|missionok=1|score=0|stars=0|unlocked=12|endless=1|wave=2|fails=1|paused=0|muted=0|auto=0|dbg=lose-stuck"
+    },
+    {
+      "name": "retry after endless fail 1 restarts same wave fresh",
+      "ok": true,
+      "detail": "CBR|screen=play|level=0|n=8|pos=1|held=9|mask=0|steps=0|budget=18|trades=0|waits=0|start_held=9|mission=fewhands|param=3|missionok=0|score=0|stars=0|unlocked=12|endless=1|wave=2|fails=1|paused=0|muted=0|auto=0|dbg=start"
+    },
+    {
+      "name": "endless waiting wave 2 reaches lose (fails=2)",
+      "ok": true,
+      "detail": "CBR|screen=lose|level=0|n=8|pos=1|held=9|mask=0|steps=5|budget=18|trades=0|waits=5|start_held=9|mission=fewhands|param=3|missionok=1|score=0|stars=0|unlocked=12|endless=1|wave=2|fails=2|paused=0|muted=0|auto=0|dbg=lose-stuck"
+    },
+    {
+      "name": "retry after endless fail 2 restarts same wave fresh",
+      "ok": true,
+      "detail": "CBR|screen=play|level=0|n=8|pos=1|held=9|mask=0|steps=0|budget=18|trades=0|waits=0|start_held=9|mission=fewhands|param=3|missionok=0|score=0|stars=0|unlocked=12|endless=1|wave=2|fails=2|paused=0|muted=0|auto=0|dbg=start"
+    },
+    {
+      "name": "third endless fail reaches run-over (fails=3)",
+      "ok": true,
+      "detail": "CBR|screen=runover|level=0|n=8|pos=1|held=9|mask=0|steps=5|budget=18|trades=0|waits=5|start_held=9|mission=fewhands|param=3|missionok=1|score=0|stars=0|unlocked=12|endless=1|wave=2|fails=3|paused=0|muted=0|auto=0|dbg=runover"
+    },
+    {
+      "name": "NEW RUN restarts endless (wave=1, fails=0)",
+      "ok": true,
+      "detail": "CBR|screen=play|level=0|n=8|pos=1|held=3|mask=0|steps=0|budget=14|trades=0|waits=0|start_held=3|mission=swift|param=10|missionok=0|score=0|stars=0|unlocked=12|endless=1|wave=1|fails=0|paused=0|muted=0|auto=0|dbg=start"
+    },
+    {
+      "name": "HUD MENU from new run back to title",
+      "ok": true,
+      "detail": "CBR|screen=title|level=0|n=8|pos=1|held=3|mask=0|steps=0|budget=14|trades=0|waits=0|start_held=3|mission=swift|param=10|missionok=0|score=0|stars=0|unlocked=12|endless=0|wave=1|fails=0|paused=0|muted=0|auto=0|dbg=start"
+    },
+    {
+      "name": "no page/console errors beyond favicon + GD ad noise",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "errors": [],
+  "logs": [
+    "warning: %c %c  background: #ffce59 background: #649ff1 [pbjs] bidderError appnexus {readyState: 4, status: 0, statusText: , responseText: , response: }",
+    "warning: %c %c  background: #ffce59 background: #649ff1 [pbjs] bidderError smartadserver {readyState: 4, status: 0, statusText: , responseText: , response: }",
+    "warning: %c %c  background: #ffce59 background: #649ff1 [pbjs] bidderError improvedigital {readyState: 4, status: 0, statusText: , responseText: , response: }",
+    "warning: %c %c  background: #ffce59 background: #649ff1 [pbjs] bidderError pubmatic {readyState: 4, status: 0, statusText: , responseText: , response: }",
+    "IGNORED-REQFAIL(ad): https://ib.adnxs.com/ut/v3/prebid",
+    "IGNORED-REQFAIL(ad): https://prg.smartadserver.com/prebid/v1",
+    "IGNORED-REQFAIL(ad): https://ad.360yield.com/545/pb?gzip=1",
+    "IGNORED-REQFAIL(ad): https://hbopenbid.pubmatic.com/translator?source=prebid-client&gzip=1",
+    "IGNORED-REQFAIL(ad): https://cdn.jsdelivr.net/gh/prebid/currency-file@1/latest.json?date=20261224",
+    "IGNORED-REQFAIL(ad): https://gum.criteo.com/sid/json?origin=prebid&topUrl=http%3A%2F%2Flocalhost%3A8949%2F&domain=localhost&cw=1&lsw=1",
+    "IGNORED-REQFAIL(ad): https://id5-sync.com/api/config/prebid",
+    "warning: [GPT] PubAdsService.disableInitialLoad is deprecated, use googletag.setConfig({disableInitialLoad: ...}) instead.\nhttps://goo.gle/gpt-message#170",
+    "log: gd-adflow, adapter-result-failure 0 ima 303",
+    "log: gd-adflow, before adInvoke 1 adsense false",
+    "log: gd-adflow, adapter-result-failure 1 adsense frequencyCapped",
+    "log: %c [developer-event] background: white; color:green; border-radius:3px;padding:6px;font-weight:bold {name: AD_ERROR, data: Object, source: core}",
+    "log: %c [developer-event] background: white; color:green; border-radius:3px;padding:6px;font-weight:bold {name: SDK_GAME_START, data: Object, source: core}",
+    "log: %c [developer-event] background: white; color:green; border-radius:3px;padding:6px;font-weight:bold after showAd {adType: preroll, args: Object}",
+    "info: showAd(AdType.Interstitial) resolved.",
+    "log: gd-adflow, before adInvoke 0 ima false",
+    "log: gd-adflow, before idhb preroll video1",
+    "warning: %c %c  background: #ffce59 background: #649ff1 [pbjs] bidderError smartadserver {readyState: 4, status: 0, statusText: , responseText: , response: }",
+    "IGNORED-REQFAIL(ad): https://prg.smartadserver.com/prebid/v1",
+    "log: gd-adflow, adapter-result-failure 0 ima 303",
+    "log: gd-adflow, before adInvoke 1 adsense false",
+    "log: gd-adflow, adapter-result-failure 1 adsense timeout",
+    "log: %c [developer-event] background: white; color:green; border-radius:3px;padding:6px;font-weight:bold {name: AD_ERROR, data: Object, source: core}",
+    "log: %c [developer-event] background: white; color:green; border-radius:3px;padding:6px;font-weight:bold {name: SDK_GAME_START, data: Object, source: core}",
+    "log: %c [developer-event] background: white; color:green; border-radius:3px;padding:6px;font-weight:bold after showAd {adType: preroll, args: Object}",
+    "info: showAd(AdType.Interstitial) resolved.",
+    "log: gd-adflow, before adInvoke 0 ima false",
+    "log: gd-adflow, before idhb preroll video1",
+    "warning: %c %c  background: #ffce59 background: #649ff1 [pbjs] bidderError pubmatic {readyState: 4, status: 0, statusText: , responseText: , response: }",
+    "log: gd-adflow, adapter-result-failure 0 ima 303",
+    "log: gd-adflow, before adInvoke 1 adsense false",
+    "log: gd-adflow, adapter-result-failure 1 adsense frequencyCapped",
+    "log: %c [developer-event] background: white; color:green; border-radius:3px;padding:6px;font-weight:bold {name: AD_ERROR, data: Object, source: core}",
+    "log: %c [developer-event] background: white; color:green; border-radius:3px;padding:6px;font-weight:bold {name: SDK_GAME_START, data: Object, source: core}",
+    "log: %c [developer-event] background: white; color:green; border-radius:3px;padding:6px;font-weight:bold after showAd {adType: preroll, args: Object}",
+    "info: showAd(AdType.Interstitial) resolved."
+  ]
+}

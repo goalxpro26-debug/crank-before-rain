@@ -1,0 +1,18 @@
+serving /home/hatch/workspace/defold/projects/crank-before-rain/dist/html5/Crank Before Rain on http://localhost:8950
+title: CBR|screen=title|level=0|n=0|pos=0|held=0|mask=0|steps=0|budget=0|trades=0|waits=0|start_held=0|mission=|param=0|missionok=0|score=0|stars=0|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=
+unlocked: 12
+PASS  L1 Clouds Over the Market score=390/390 minutes=9/9 stars=3 missionok=1
+PASS  L2 The Borrowed Wrench score=390/390 minutes=7/7 stars=3 missionok=1
+PASS  L3 Bakery Detour score=390/390 minutes=14/14 stars=3 missionok=1
+PASS  L4 Dry Shoes score=390/390 minutes=13/13 stars=3 missionok=1
+PASS  L5 Lamp at the Fountain score=380/380 minutes=14/14 stars=3 missionok=1
+PASS  L6 Under the Arch score=380/380 minutes=11/11 stars=3 missionok=1
+PASS  L7 Bus Stop Sprint score=380/380 minutes=12/12 stars=3 missionok=1
+PASS  L8 Few Hands score=380/380 minutes=16/16 stars=3 missionok=1
+PASS  L9 Orchard Gate Visit score=380/380 minutes=14/14 stars=3 missionok=1
+PASS  L10 Low Street Rising score=380/380 minutes=14/14 stars=3 missionok=1
+PASS  L11 Lamp Before Dark score=380/380 minutes=18/18 stars=3 missionok=1
+PASS  L12 Pool House Storm score=380/380 minutes=21/21 stars=3 missionok=1
+errors=0 
+
+SWEEP 12/12 PASS
